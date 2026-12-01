@@ -5,10 +5,7 @@
 
 ## 🌐 Connect With Me
 <p align="center">
-  <a href="https://www.instagram.com/adeal29_">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/ade-alrizal-715899345">
+  <a  href="https://www.linkedin.com/in/ade-alrizal-715899345">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:adealrizal19@gmail.com">
