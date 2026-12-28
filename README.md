@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7AA2F7¢er=true&vCenter=true&width=650&lines=Android+Developer+%7C+Kotlin+%26+Jetpack+Compose;Best+Project+Awardee+-+Infinite+Learning;Informatics+Engineering+Graduate+%28GPA+3.80%2F4.00%29;Based+in+Medan%2C+North+Sumatra%2C+Indonesia" alt="Typing Animation" />
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/ade-alrizal">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
   </a>
